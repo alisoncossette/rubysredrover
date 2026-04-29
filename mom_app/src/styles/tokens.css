@@ -1,0 +1,61 @@
+:root {
+  --bg-app: #0b0b14;
+  --bg-elev: #15151f;
+  --bg-card: #1a1a26;
+  --bg-card-hover: #21212f;
+  --border: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --text-primary: #f4f4fa;
+  --text-secondary: rgba(244, 244, 250, 0.72);
+  --text-muted: rgba(244, 244, 250, 0.5);
+  --accent-mom: #ff7a6c;
+  --accent-jane: #7ac4ff;
+  --shadow-card: 0 12px 32px rgba(0, 0, 0, 0.45);
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --font-stack: -apple-system, BlinkMacSystemFont, 'Inter', 'SF Pro Display',
+    'Segoe UI', Roboto, sans-serif;
+  --mood-color: rgb(100, 220, 100);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--bg-app);
+  color: var(--text-primary);
+  font-family: var(--font-stack);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+  color: inherit;
+}
+
+button:focus-visible,
+[role='button']:focus-visible {
+  outline: 2px solid var(--mood-color);
+  outline-offset: 2px;
+}
