@@ -1,0 +1,16 @@
+{
+  "people": [
+    {
+      "id": "mom",
+      "name": "Mom",
+      "role": "Primary caregiver · all access",
+      "scopes": ["mood:read", "location:status", "beacon:trigger", "wave:send"]
+    },
+    {
+      "id": "jane",
+      "name": "Jane",
+      "role": "PCA · mood:read",
+      "scopes": ["mood:read"]
+    }
+  ]
+}
